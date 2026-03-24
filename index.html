@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Pizzaria Express</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff8f0;
+    }
+
+    header {
+      background-color: #c62828;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #8e0000;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .banner {
+      background-image: url('https://images.unsplash.com/photo-1601924928376-3ec9c5d15c5b');
+      background-size: cover;
+      background-position: center;
+      height: 300px;
+    }
+
+    .container {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .pizza {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .pizza h3 {
+      color: #c62828;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background-color: #25d366;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .social {
+      margin-top: 30px;
+    }
+
+    .social a {
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 20px;
+      color: #c62828;
+    }
+
+    footer {
+      background-color: #c62828;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍕 Pizzaria Express</h1>
+  <p>Entrega rápida e sabor incrível!</p>
+</header>
+
+<nav>
+  <a href="#menu">Cardápio</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<div class="banner"></div>
+
+<div class="container" id="menu">
+  <h2>Nosso Cardápio</h2>
+
+  <div class="menu">
+
+    <div class="pizza">
+      <h3>Calabresa</h3>
+      <p>Molho, queijo, calabresa e cebola</p>
+      <p><strong>R$ 35,00</strong></p>
+      <a class="btn" href="https://wa.me/5585999999999?text=Quero%20uma%20pizza%20de%20calabresa">
+        Pedir no WhatsApp
+      </a>
+    </div>
+
+    <div class="pizza">
+      <h3>Frango com Catupiry</h3>
+      <p>Frango desfiado + catupiry</p>
+      <p><strong>R$ 38,00</strong></p>
+      <a class="btn" href="https://wa.me/5585999999999?text=Quero%20uma%20pizza%20de%20frango%20com%20catupiry">
+        Pedir no WhatsApp
+      </a>
+    </div>
+
+    <div class="pizza">
+      <h3>Marguerita</h3>
+      <p>Queijo, tomate e manjericão</p>
+      <p><strong>R$ 32,00</strong></p>
+      <a class="btn" href="https://wa.me/5585999999999?text=Quero%20uma%20pizza%20marguerita">
+        Pedir no WhatsApp
+      </a>
+    </div>
+
+  </div>
+
+  <div class="social" id="contato">
+    <h2>Siga-nos</h2>
+
+    <a href="https://instagram.com/suapizzaria" target="_blank">
+      📸 Instagram
+    </a>
+
+    <a href="https://facebook.com/suapizzaria" target="_blank">
+      👍 Facebook
+    </a>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Pizzaria Express - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
